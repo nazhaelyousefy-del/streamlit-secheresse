@@ -1,1 +1,6 @@
 streamlit-folium
+
+streamlit
+pandas
+numpy
+matplotlib
